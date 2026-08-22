@@ -1,37 +1,21 @@
 <div align="center">
 
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F75C7B&center=true&vCenter=true&random=false&width=600&height=70&lines=Hi+%F0%9F%91%8B%2C+I'm+Amitava+Giri;AI+%2F+ML+Engineer;Ethical+Hacking+Enthusiast;Full+Stack+Developer" alt="Typing SVG" />
-</a>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834431-1c3faf80-a447-11eb-8a9d-f9881d573b5b.gif" width="100%">
+<!-- Hero -->
+<img src="assets/header.svg" width="100%" alt="Amitava Giri — AI / ML Engineer" />
 
 </div>
 
-<!-- About Section -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="25" height="25">&nbsp; About Me
+<!-- About -->
+<p align="center"><img src="assets/section-about.svg" alt="About Me" /></p>
 
-```python
-class AmitavaGiri:
-    def __init__(self):
-        self.name = "Amitava Giri"
-        self.role = "AI / ML Engineer & Full Stack Developer"
-        self.interests = ["Ethical Hacking", "Artificial Intelligence", "Machine Learning", "Web Security"]
-        self.currently_learning = "Advanced Cybersecurity & LLM Applications"
-        self.email = "amitavagiri074@gmail.com"
-        self.linkedin = "linkedin.com/in/amitava-giri"
-
-    def say_hi(self):
-        print("Thanks for dropping by! Let's build something amazing together 🚀")
-
-me = AmitavaGiri()
-me.say_hi()
-```
+<div align="center">
+  <img src="assets/about-card.svg" width="100%" alt="About Amitava Giri" />
+</div>
 
 <!-- Tech Stack -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="25" height="25">&nbsp; Tech Stack
+<p align="center"><img src="assets/section-tech.svg" alt="Tech Stack" /></p>
 
+<div align="center">
 <table>
   <tr>
     <td align="center" width="50%">
@@ -76,19 +60,20 @@ me.say_hi()
     </td>
   </tr>
 </table>
+</div>
 
 <!-- GitHub Stats -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="25" height="25">&nbsp; GitHub Stats
+<p align="center"><img src="assets/section-stats.svg" alt="GitHub Stats" /></p>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amitava121&show_icons=true&theme=radical&hide_border=true&count_private=true&title_color=F75C7B&icon_color=F75C7B" height="180" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amitava121&layout=compact&theme=radical&hide_border=true&title_color=F75C7B" height="180" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=amitava121&show_icons=true&theme=radical&hide_border=true&count_private=true&bg_color=0B0B1A&title_color=F75C7B&icon_color=F75C7B&text_color=C8C8E0" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amitava121&layout=compact&theme=radical&hide_border=true&bg_color=0B0B1A&title_color=F75C7B&text_color=C8C8E0" height="180" alt="Top Languages" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amitava121&theme=radical&hide_border=true&ring=F75C7B&fire=F75C7B&currStreakLabel=F75C7B" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amitava121&theme=radical&hide_border=true&background=0B0B1A&ring=F75C7B&fire=F75C7B&currStreakLabel=F75C7B&sideLabels=C8C8E0&dates=C8C8E0" alt="GitHub Streak" />
 </div>
 
 <br>
@@ -97,15 +82,14 @@ me.say_hi()
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=amitava121&theme=react-dark&hide_border=true&area=true&color=F75C7B&line=F75C7B&point=FF6B9D" alt="Activity Graph" width="90%" />
 </div>
 
-<!-- Trophies -->
+<br>
+
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=amitava121&theme=radical&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7" alt="Trophies" />
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834431-1c3faf80-a447-11eb-8a9d-f9881d573b5b.gif" width="100%">
-
 <!-- Featured Projects -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" width="25" height="25">&nbsp; Featured Projects
+<p align="center"><img src="assets/section-projects.svg" alt="Featured Projects" /></p>
 
 <table>
   <tr>
@@ -198,10 +182,8 @@ me.say_hi()
   </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834431-1c3faf80-a447-11eb-8a9d-f9881d573b5b.gif" width="100%">
-
-<!-- Connect Section -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Handshake.png" width="25" height="25">&nbsp; Let's Connect
+<!-- Connect -->
+<p align="center"><img src="assets/section-connect.svg" alt="Let's Connect" /></p>
 
 <div align="center">
 
@@ -215,17 +197,14 @@ me.say_hi()
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-</div>
+<br><br>
 
-<br>
+<img src="https://komarev.com/ghpvc/?username=amitava121&label=Profile%20Views&color=F75C7B&style=for-the-badge&label=Visitors" alt="Visitor Count" />
 
-<!-- Visitor Counter -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=amitava121&label=Profile%20Views&color=F75C7B&style=for-the-badge&label=Visitors" alt="Visitor Count" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&text=Amitava%20Giri&fontSize=20&fontColor=fff&animation=fadeIn" width="100%" />
+  <img src="assets/footer.svg" width="100%" alt="Amitava Giri — Footer" />
 </div>
