@@ -12,11 +12,11 @@ Primary audiences are general GitHub visitors, recruiters and hiring managers, a
 
 ## Product Purpose
 
-The profile presents Amitava Giri as a polished software engineer and full-stack developer with applied AI/ML and security interests. Success means the profile looks credible, current, cohesive, and easy to scan.
+The profile presents Amitava Giri as a polished software engineer and full-stack developer across web and mobile, with applied AI/ML and security interests. Success means the profile looks credible, current, cohesive, and easy to scan.
 
 ## Positioning
 
-The profile's distinct position is the combination of practical software engineering, full-stack product work, applied AI/ML, and ethical hacking/web security interest.
+The profile's distinct position is the combination of practical software engineering, full-stack product work across web and mobile, applied AI/ML, and ethical hacking/web security interest.
 
 ## Operating Context
 
@@ -32,7 +32,7 @@ The artifact is a GitHub profile README rendered by GitHub. GitHub sanitizes HTM
 
 ## Brand Commitments
 
-Use the name Amitava Giri and the established professional identity: software engineer, full-stack developer, ethical hacking enthusiast, with applied AI/ML interests. Do not present applied AI/ML interest as his primary professional title. The user prefers a polished result over a single narrow conversion goal.
+Use the name Amitava Giri and the established professional identity: software engineer, full-stack developer across web and mobile, ethical hacking enthusiast, with applied AI/ML interests. Do not present applied AI/ML interest as his primary professional title. The user prefers a polished result over a single narrow conversion goal.
 
 ## Evidence on Hand
 

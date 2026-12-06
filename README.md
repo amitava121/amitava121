@@ -2,9 +2,9 @@
 
 <!-- Hero -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header.svg" />
-  <img src="assets/header.svg" width="920" height="320" alt="Amitava Giri — software engineer and security-minded full-stack developer" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=20261206-motion" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header.svg?v=20261206-motion" />
+  <img src="assets/header.svg?v=20261206-motion" width="920" height="320" alt="Amitava Giri — software engineer and security-minded full-stack developer" />
 </picture>
 
 </div>
@@ -12,43 +12,43 @@
 <!-- About -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/section-about.svg" />
-    <img src="assets/section-about.svg" width="380" height="64" alt="About me" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.svg?v=20261206-motion" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/section-about.svg?v=20261206-motion" />
+    <img src="assets/section-about.svg?v=20261206-motion" width="380" height="64" alt="About me" />
   </picture>
 </p>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/about-card-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/about-card.svg" />
-    <img src="assets/about-card.svg" width="920" height="360" alt="About Amitava Giri: software engineer and full-stack developer building secure, useful systems" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/about-card-dark.svg?v=20261206-motion" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/about-card.svg?v=20261206-motion" />
+    <img src="assets/about-card.svg?v=20261206-motion" width="920" height="360" alt="About Amitava Giri: software engineer and full-stack developer building web, mobile, and secure systems" />
   </picture>
 </div>
 
 <!-- Tech Stack -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/section-tech-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/section-tech.svg" />
-    <img src="assets/section-tech.svg" width="380" height="64" alt="Tech stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-tech-dark.svg?v=20261206-motion" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/section-tech.svg?v=20261206-motion" />
+    <img src="assets/section-tech.svg?v=20261206-motion" width="380" height="64" alt="Tech stack" />
   </picture>
 </p>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/tech-stack.svg" />
-    <img src="assets/tech-stack.svg" width="920" height="388" alt="Technology stack: AI/ML, web and product engineering, security tools, and data technologies" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg?v=20261206-motion" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/tech-stack.svg?v=20261206-motion" />
+    <img src="assets/tech-stack.svg?v=20261206-motion" width="920" height="560" alt="Technology stack: AI/ML, web products, mobile apps, backend infrastructure, security tools, and data technologies" />
   </picture>
 </div>
 
 <!-- GitHub Stats -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/section-stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/section-stats.svg" />
-    <img src="assets/section-stats.svg" width="380" height="64" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-stats-dark.svg?v=20261206-motion" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/section-stats.svg?v=20261206-motion" />
+    <img src="assets/section-stats.svg?v=20261206-motion" width="380" height="64" alt="GitHub stats" />
   </picture>
 </p>
 
@@ -78,9 +78,9 @@
 <!-- Featured Projects -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/section-projects-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/section-projects.svg" />
-    <img src="assets/section-projects.svg" width="420" height="64" alt="Featured projects" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-projects-dark.svg?v=20261206-motion" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/section-projects.svg?v=20261206-motion" />
+    <img src="assets/section-projects.svg?v=20261206-motion" width="420" height="64" alt="Featured projects" />
   </picture>
 </p>
 
@@ -129,9 +129,9 @@ Retrieval-augmented Q&amp;A system for Dr. Ambedkar's speeches, built with LangC
 <!-- Connect -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/section-connect-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/section-connect.svg" />
-    <img src="assets/section-connect.svg" width="380" height="64" alt="Let's connect" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-connect-dark.svg?v=20261206-motion" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/section-connect.svg?v=20261206-motion" />
+    <img src="assets/section-connect.svg?v=20261206-motion" width="380" height="64" alt="Let's connect" />
   </picture>
 </p>
 
@@ -142,8 +142,8 @@ Retrieval-augmented Q&amp;A system for Dr. Ambedkar's speeches, built with LangC
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer.svg" />
-    <img src="assets/footer.svg" width="920" height="130" alt="Amitava Giri — thanks for visiting" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=20261206-motion" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer.svg?v=20261206-motion" />
+    <img src="assets/footer.svg?v=20261206-motion" width="920" height="130" alt="Amitava Giri — thanks for visiting" />
   </picture>
 </div>

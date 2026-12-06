@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="388" viewBox="0 0 920 388" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" role="img" aria-labelledby="title desc">
   <title id="title">Technology stack</title>
-  <desc id="desc">Technology stack</desc>
-  <rect x="12" y="12" width="896" height="364" rx="30" fill="#101828" stroke="#2A3A52"/>
+  <desc id="desc">Technology stack spanning AI/ML, web products, mobile apps, backend infrastructure, security, and data</desc>
+  <rect x="12" y="12" width="896" height="536" rx="30" fill="#101828" stroke="#2A3A52"/>
   <rect x="36" y="34" width="408" height="146" rx="22" fill="#162033" stroke="#2A3A52"/>
   <circle cx="64" cy="64" r="7" fill="#A5B4FC"/>
   <text x="80" y="65" dominant-baseline="central" font-size="18" font-weight="720" fill="#EDF3FC">AI / ML</text>
@@ -18,29 +18,51 @@
   <text x="520" y="65" dominant-baseline="central" font-size="18" font-weight="720" fill="#EDF3FC">Web &amp; product</text>
   <rect x="498" y="90" width="95" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="545.5" y="104" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">TypeScript</text>
   <rect x="603" y="90" width="95" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="650.5" y="104" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">JavaScript</text>
-  <rect x="708" y="90" width="52" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="734.0" y="104" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">HTML</text>
-  <rect x="770" y="90" width="52" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="796.0" y="104" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">CSS</text>
-  <rect x="498" y="126" width="73" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="534.5" y="140" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">FastAPI</text>
-  <rect x="581" y="126" width="95" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="628.5" y="140" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">SQLAlchemy</text>
-  <rect x="686" y="126" width="95" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="733.5" y="140" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">WebSockets</text>
-  <rect x="498" y="162" width="116" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="556.0" y="176" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Firebase Auth</text>
-  <rect x="624" y="162" width="66" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="657.0" y="176" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Docker</text>
-  <rect x="700" y="162" width="52" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="726.0" y="176" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Git</text>
-  <rect x="762" y="162" width="73" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="798.5" y="176" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">SwiftUI</text>
-    <rect x="36" y="204" width="408" height="146" rx="22" fill="#162033" stroke="#2A3A52"/>
-  <circle cx="64" cy="234" r="7" fill="#7DD3FC"/>
-  <text x="80" y="235" dominant-baseline="central" font-size="18" font-weight="720" fill="#EDF3FC">Security</text>
-  <rect x="58" y="260" width="130" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="123.0" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Ethical hacking</text>
-  <rect x="198" y="260" width="95" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="245.5" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Kali Linux</text>
-  <rect x="303" y="260" width="52" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="329.0" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Nmap</text>
-  <rect x="58" y="296" width="95" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="105.5" y="310" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Burp Suite</text>
-  <rect x="163" y="296" width="109" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="217.5" y="310" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Web security</text>
+  <rect x="708" y="90" width="59" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="737.5" y="104" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">React</text>
+  <rect x="777" y="90" width="73" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="813.5" y="104" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Next.js</text>
+  <rect x="498" y="126" width="52" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="524.0" y="140" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Vite</text>
+  <rect x="560" y="126" width="109" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="614.5" y="140" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Tailwind CSS</text>
+  <rect x="679" y="126" width="80" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="719.0" y="140" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Three.js</text>
+  <rect x="769" y="126" width="52" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="795.0" y="140" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">HTML</text>
+  <rect x="498" y="162" width="52" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="524.0" y="176" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">CSS</text>
+  <rect x="36" y="204" width="408" height="146" rx="22" fill="#162033" stroke="#2A3A52"/>
+  <circle cx="64" cy="234" r="7" fill="#FCD34D"/>
+  <text x="80" y="235" dominant-baseline="central" font-size="18" font-weight="720" fill="#EDF3FC">Mobile apps</text>
+  <rect x="58" y="260" width="59" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="87.5" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Swift</text>
+  <rect x="127" y="260" width="73" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="163.5" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">SwiftUI</text>
+  <rect x="210" y="260" width="52" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="236.0" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">iOS</text>
+  <rect x="272" y="260" width="66" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="305.0" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Kotlin</text>
+  <rect x="58" y="296" width="130" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="123.0" y="310" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Jetpack Compose</text>
+  <rect x="198" y="296" width="166" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="281.0" y="310" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Kotlin Multiplatform</text>
+  <rect x="58" y="332" width="73" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="94.5" y="346" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Android</text>
+  <rect x="141" y="332" width="52" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="167.0" y="346" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Dart</text>
+  <rect x="203" y="332" width="73" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="239.5" y="346" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Flutter</text>
   <rect x="476" y="204" width="408" height="146" rx="22" fill="#162033" stroke="#2A3A52"/>
-  <circle cx="504" cy="234" r="7" fill="#FCD34D"/>
-  <text x="520" y="235" dominant-baseline="central" font-size="18" font-weight="720" fill="#EDF3FC">Data</text>
-  <rect x="498" y="260" width="66" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="531.0" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Pandas</text>
-  <rect x="574" y="260" width="59" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="603.5" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">NumPy</text>
-  <rect x="643" y="260" width="95" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="690.5" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Matplotlib</text>
-  <rect x="748" y="260" width="66" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="781.0" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">SQLite</text>
-  <rect x="498" y="296" width="95" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="545.5" y="310" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">PostgreSQL</text>
+  <circle cx="504" cy="234" r="7" fill="#A5B4FC"/>
+  <text x="520" y="235" dominant-baseline="central" font-size="18" font-weight="720" fill="#EDF3FC">Backend &amp; infrastructure</text>
+  <rect x="498" y="260" width="73" height="28" rx="14" fill="#132039" stroke="#A5B4FC" stroke-opacity="0.35"/><text x="534.5" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">FastAPI</text>
+  <rect x="581" y="260" width="73" height="28" rx="14" fill="#132039" stroke="#A5B4FC" stroke-opacity="0.35"/><text x="617.5" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Node.js</text>
+  <rect x="664" y="260" width="73" height="28" rx="14" fill="#132039" stroke="#A5B4FC" stroke-opacity="0.35"/><text x="700.5" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Fastify</text>
+  <rect x="747" y="260" width="66" height="28" rx="14" fill="#132039" stroke="#A5B4FC" stroke-opacity="0.35"/><text x="780.0" y="274" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">NestJS</text>
+  <rect x="498" y="296" width="95" height="28" rx="14" fill="#132039" stroke="#A5B4FC" stroke-opacity="0.35"/><text x="545.5" y="310" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">SQLAlchemy</text>
+  <rect x="603" y="296" width="95" height="28" rx="14" fill="#132039" stroke="#A5B4FC" stroke-opacity="0.35"/><text x="650.5" y="310" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">WebSockets</text>
+  <rect x="708" y="296" width="66" height="28" rx="14" fill="#132039" stroke="#A5B4FC" stroke-opacity="0.35"/><text x="741.0" y="310" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Docker</text>
+  <rect x="498" y="332" width="80" height="28" rx="14" fill="#132039" stroke="#A5B4FC" stroke-opacity="0.35"/><text x="538.0" y="346" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Firebase</text>
+  <rect x="588" y="332" width="59" height="28" rx="14" fill="#132039" stroke="#A5B4FC" stroke-opacity="0.35"/><text x="617.5" y="346" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Redis</text>
+  <rect x="36" y="374" width="408" height="146" rx="22" fill="#162033" stroke="#2A3A52"/>
+  <circle cx="64" cy="404" r="7" fill="#7DD3FC"/>
+  <text x="80" y="405" dominant-baseline="central" font-size="18" font-weight="720" fill="#EDF3FC">Security</text>
+  <rect x="58" y="430" width="130" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="123.0" y="444" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Ethical hacking</text>
+  <rect x="198" y="430" width="95" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="245.5" y="444" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Kali Linux</text>
+  <rect x="303" y="430" width="52" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="329.0" y="444" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Nmap</text>
+  <rect x="58" y="466" width="95" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="105.5" y="480" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Burp Suite</text>
+  <rect x="163" y="466" width="109" height="28" rx="14" fill="#132039" stroke="#7DD3FC" stroke-opacity="0.35"/><text x="217.5" y="480" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Web security</text>
+  <rect x="476" y="374" width="408" height="146" rx="22" fill="#162033" stroke="#2A3A52"/>
+  <circle cx="504" cy="404" r="7" fill="#FCD34D"/>
+  <text x="520" y="405" dominant-baseline="central" font-size="18" font-weight="720" fill="#EDF3FC">Data</text>
+  <rect x="498" y="430" width="66" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="531.0" y="444" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Pandas</text>
+  <rect x="574" y="430" width="59" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="603.5" y="444" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">NumPy</text>
+  <rect x="643" y="430" width="95" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="690.5" y="444" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">Matplotlib</text>
+  <rect x="748" y="430" width="66" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="781.0" y="444" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">SQLite</text>
+  <rect x="498" y="466" width="95" height="28" rx="14" fill="#132039" stroke="#FCD34D" stroke-opacity="0.35"/><text x="545.5" y="480" text-anchor="middle" dominant-baseline="central" font-size="12.2" font-weight="590" fill="#EDF3FC">PostgreSQL</text>
 </svg>
