@@ -136,11 +136,29 @@ Retrieval-augmented Q&amp;A system for Dr. Ambedkar's speeches, built with LangC
 </p>
 
 <p align="center">
-  <strong><a href="https://www.linkedin.com/in/amitava-giri">LinkedIn</a></strong>
-  ·
-  <strong><a href="mailto:amitavagiri074@gmail.com">Email</a></strong>
-  ·
-  <strong><a href="https://github.com/amitava121">GitHub</a></strong>
+  <a href="https://www.linkedin.com/in/amitava-giri">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/connect-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/connect-linkedin.svg" />
+      <img src="assets/connect-linkedin.svg" width="150" height="44" alt="Connect on LinkedIn" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:amitavagiri074@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/connect-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/connect-email.svg" />
+      <img src="assets/connect-email.svg" width="126" height="44" alt="Email Amitava Giri" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/amitava121">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/connect-github-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/connect-github.svg" />
+      <img src="assets/connect-github.svg" width="138" height="44" alt="View Amitava Giri's GitHub profile" />
+    </picture>
+  </a>
 </p>
 
 <br>
