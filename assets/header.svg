@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="320" viewBox="0 0 920 320" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Amitava Giri — software engineer and security-minded full-stack developer</title>
+  <desc id="desc">Amitava Giri — software engineer and security-minded full-stack developer</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#D7E2EE" stroke-width="1" opacity="0.48"/>
+    </pattern>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#0E7490"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="896" height="296" rx="30" fill="#F6F9FC" stroke="#D7E2EE"/>
+  <rect x="12" y="12" width="896" height="296" rx="30" fill="url(#grid)" opacity="0.34"/>
+  <circle cx="78" cy="92" r="38" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="78" cy="92" r="46" fill="none" stroke="#0E7490" stroke-opacity="0.32" stroke-dasharray="3 7"/>
+  <text x="78" y="92" text-anchor="middle" dominant-baseline="central" font-size="23" font-weight="760" fill="#4F46E5">AG</text>
+
+  <text x="136" y="78" font-size="17" fill="#52627A" font-weight="500">Hi, I’m</text>
+  <text x="136" y="126" font-size="43" font-weight="780" letter-spacing="-0.8" fill="#172033">Amitava Giri</text>
+  <rect x="136" y="143" width="116" height="4" rx="2" fill="#4F46E5"/>
+  <rect x="252" y="143" width="42" height="4" rx="2" fill="#0E7490"/>
+
+  <text x="64" y="190" font-size="19" font-weight="650" fill="#172033">Software engineer · full-stack developer</text>
+  <text x="64" y="220" font-size="15" fill="#52627A">I build secure software across product, data, and applied AI.</text>
+  <rect x="64" y="246" width="120" height="30" rx="15" fill="#F8FBFF" stroke="#4F46E5" stroke-opacity="0.45"/><text x="124.0" y="261" text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600" fill="#172033" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">Applied AI/ML</text>
+  <rect x="196" y="246" width="134" height="30" rx="15" fill="#F8FBFF" stroke="#0E7490" stroke-opacity="0.45"/><text x="263.0" y="261" text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600" fill="#172033" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">Ethical hacking</text>
+  <rect x="342" y="246" width="163" height="30" rx="15" fill="#F8FBFF" stroke="#B45309" stroke-opacity="0.45"/><text x="423.5" y="261" text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600" fill="#172033" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">Full-stack products</text>
+  <rect x="560" y="54" width="306" height="204" rx="24" fill="#FFFFFF" fill-opacity="0.88" stroke="#D7E2EE"/>
+  <text x="586" y="84" font-size="12.5" font-family="'SFMono-Regular','Fira Code','Consolas',monospace" fill="#52627A">system map</text>
+  <path d="M626 133 H675" stroke="#D7E2EE" stroke-width="2"/>
+  <path d="M724 133 H773" stroke="#D7E2EE" stroke-width="2"/>
+  <path d="M700 150 V178" stroke="#D7E2EE" stroke-width="2"/>
+  <path d="M626 133 H675" stroke="url(#flow)" stroke-width="2" stroke-dasharray="5 6"/>
+  <path d="M724 133 H773" stroke="url(#flow)" stroke-width="2" stroke-dasharray="5 6"/>
+  <path d="M700 150 V178" stroke="#0E7490" stroke-width="2" stroke-dasharray="4 5"/>
+  <circle cx="626" cy="133" r="4" fill="#4F46E5"/>
+  <circle cx="724" cy="133" r="4" fill="#4F46E5"/>
+  <circle cx="700" cy="178" r="4" fill="#0E7490"/>
+  <rect x="582" y="112" width="88" height="38" rx="19" fill="#EEF4FF" stroke="#4F46E5" stroke-opacity="0.55"/><text x="626.0" y="131" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="650" fill="#172033">Data</text>
+  <rect x="676" y="112" width="92" height="38" rx="19" fill="#EEF4FF" stroke="#4F46E5" stroke-opacity="0.55"/><text x="722.0" y="131" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="650" fill="#172033">Model</text>
+  <rect x="774" y="112" width="78" height="38" rx="19" fill="#EEF4FF" stroke="#0E7490" stroke-opacity="0.55"/><text x="813.0" y="131" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="650" fill="#172033">Product</text>
+  <rect x="650" y="178" width="104" height="38" rx="19" fill="#EEF4FF" stroke="#0E7490" stroke-opacity="0.55"/><text x="702.0" y="197" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="650" fill="#172033">Security</text>
+  <path d="M814 184 l15 6 v10 c0 10-7 17-15 21 c-8-4-15-11-15-21 v-10 z" fill="none" stroke="#0E7490" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M807 199 l5 5 l10-11" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="586" y="238" font-size="12" font-family="'SFMono-Regular','Fira Code','Consolas',monospace" fill="#52627A">data → intelligence → useful products</text>
+</svg>

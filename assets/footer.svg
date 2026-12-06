@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="130" viewBox="0 0 920 130" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Amitava Giri — closing footer</title>
+  <desc id="desc">Amitava Giri — closing footer</desc>
+  <rect x="12" y="12" width="896" height="106" rx="28" fill="#F6F9FC" stroke="#D7E2EE"/>
+  <path d="M88 65 H344" stroke="#D7E2EE" stroke-width="2"/>
+  <path d="M576 65 H832" stroke="#D7E2EE" stroke-width="2"/>
+  <circle cx="344" cy="65" r="5" fill="#4F46E5"/>
+  <circle cx="576" cy="65" r="5" fill="#0E7490"/>
+  <text x="460" y="55" text-anchor="middle" font-size="23" font-weight="760" fill="#172033">Amitava Giri</text>
+  <text x="460" y="84" text-anchor="middle" font-size="13.5" fill="#52627A">Thanks for visiting — let’s build something useful.</text>
+</svg>

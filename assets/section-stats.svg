@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="64" viewBox="0 0 380 64" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub stats</title>
+  <desc id="desc">GitHub stats</desc>
+  <path d="M8 32 H372" stroke="#D7E2EE" stroke-width="2"/>
+  <circle cx="29" cy="32" r="10" fill="none" stroke="#0E7490" stroke-opacity="0.35"/>
+  <circle cx="29" cy="32" r="5.5" fill="#4F46E5"/>
+  <rect x="48" y="11" width="156" height="42" rx="21" fill="#FFFFFF" stroke="#D7E2EE"/>
+  <text x="66" y="32" dominant-baseline="central" font-size="18" font-weight="700" fill="#172033">GitHub stats</text>
+  <circle cx="352" cy="32" r="4" fill="#0E7490" opacity="0.8"/>
+</svg>
