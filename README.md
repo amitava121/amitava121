@@ -137,17 +137,17 @@ Retrieval-augmented Q&amp;A system for Dr. Ambedkar's speeches, built with LangC
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amitava-giri"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/connect-linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/connect-linkedin.svg" />
-      <img src="assets/connect-linkedin.svg" width="166" height="44" alt="Connect on LinkedIn" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/connect-linkedin-dark.svg?v=20261206" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/connect-linkedin.svg?v=20261206" />
+      <img src="assets/connect-linkedin.svg?v=20261206" width="166" height="44" alt="Connect on LinkedIn" />
     </picture></a><a href="mailto:amitavagiri074@gmail.com"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/connect-email-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/connect-email.svg" />
-      <img src="assets/connect-email.svg" width="142" height="44" alt="Email Amitava Giri" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/connect-email-dark.svg?v=20261206" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/connect-email.svg?v=20261206" />
+      <img src="assets/connect-email.svg?v=20261206" width="142" height="44" alt="Email Amitava Giri" />
     </picture></a><a href="https://github.com/amitava121"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/connect-github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/connect-github.svg" />
-      <img src="assets/connect-github.svg" width="138" height="44" alt="View Amitava Giri's GitHub profile" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/connect-github-dark.svg?v=20261206" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/connect-github.svg?v=20261206" />
+      <img src="assets/connect-github.svg?v=20261206" width="138" height="44" alt="View Amitava Giri's GitHub profile" />
     </picture></a>
 </p>
 
